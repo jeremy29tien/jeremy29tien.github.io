@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 436" width="800" height="436">
+<title>SST-2 accuracy on validation and test</title>
+<rect width="800" height="436" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#25344a">
+<text x="265" y="34" text-anchor="end" fill="#25344a" font-weight="700">Validation accuracy</text>
+<text x="535" y="34" text-anchor="start" fill="#25344a" font-weight="700">Test accuracy</text>
+<path d="M310 57V410" stroke="#c8d2df" stroke-width="1.5"/>
+<path d="M490 57V410" stroke="#c8d2df" stroke-width="1.5"/>
+<path d="M310 77.6L490 80.8" stroke="#95a5b8" stroke-width="2.2"/>
+<path d="M310 77.6L275 73.6" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="310" cy="77.6" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="265" y="79.6" text-anchor="end" fill="#394b61" font-weight="700">95.64%</text>
+<text x="182" y="79.6" text-anchor="end" fill="#394b61" font-weight="400">DeBERTa-v3-base</text>
+<path d="M490 80.8L525 80.8" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="490" cy="80.8" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="535" y="86.8" text-anchor="start" fill="#394b61" font-weight="700">95.39%</text>
+<text x="618" y="86.8" text-anchor="start" fill="#394b61" font-weight="400">DeBERTa-v3-base</text>
+<path d="M310 252.3L490 220.0" stroke="#1659a4" stroke-width="2.2"/>
+<path d="M310 252.3L275 231.4" stroke="#1659a4" stroke-width="1.5"/>
+<circle cx="310" cy="252.3" r="3.6" fill="#1659a4" stroke="white" stroke-width="1"/>
+<text x="265" y="237.4" text-anchor="end" fill="#1659a4" font-weight="700">82.00%</text>
+<text x="182" y="237.4" text-anchor="end" fill="#1659a4" font-weight="400">GPT-6.1-Sol</text>
+<path d="M490 220.0L525 189.8" stroke="#1659a4" stroke-width="1.5"/>
+<circle cx="490" cy="220.0" r="3.6" fill="#1659a4" stroke="white" stroke-width="1"/>
+<text x="535" y="195.8" text-anchor="start" fill="#1659a4" font-weight="700">84.51%</text>
+<text x="618" y="195.8" text-anchor="start" fill="#1659a4" font-weight="400">GPT-6.1-Sol</text>
+<path d="M310 264.0L490 246.0" stroke="#95a5b8" stroke-width="2.2"/>
+<path d="M310 264.0L275 261.4" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="310" cy="264.0" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="265" y="267.4" text-anchor="end" fill="#394b61" font-weight="700">81.08%</text>
+<text x="182" y="267.4" text-anchor="end" fill="#394b61" font-weight="400">Claude Opus 5.5</text>
+<path d="M490 246.0L525 219.8" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="490" cy="246.0" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="535" y="225.8" text-anchor="start" fill="#394b61" font-weight="700">82.48%</text>
+<text x="618" y="225.8" text-anchor="start" fill="#394b61" font-weight="400">Claude Opus 5.5</text>
+<path d="M310 239.0L490 249.5" stroke="#95a5b8" stroke-width="2.2"/>
+<path d="M310 239.0L275 201.4" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="310" cy="239.0" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="265" y="207.4" text-anchor="end" fill="#394b61" font-weight="700">83.03%</text>
+<text x="182" y="207.4" text-anchor="end" fill="#394b61" font-weight="400">GPT-6-Astra</text>
+<path d="M490 249.5L525 249.8" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="490" cy="249.5" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="535" y="255.8" text-anchor="start" fill="#394b61" font-weight="700">82.21%</text>
+<text x="618" y="255.8" text-anchor="start" fill="#394b61" font-weight="400">GPT-6-Astra</text>
+<path d="M310 274.3L490 262.2" stroke="#95a5b8" stroke-width="2.2"/>
+<path d="M310 274.3L275 291.4" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="310" cy="274.3" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="265" y="297.4" text-anchor="end" fill="#394b61" font-weight="700">80.28%</text>
+<text x="182" y="297.4" text-anchor="end" fill="#394b61" font-weight="400">TF-IDF + logistic</text>
+<path d="M490 262.2L525 279.8" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="490" cy="262.2" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="535" y="285.8" text-anchor="start" fill="#394b61" font-weight="700">81.22%</text>
+<text x="618" y="285.8" text-anchor="start" fill="#394b61" font-weight="400">TF-IDF + logistic</text>
+<path d="M310 277.2L490 271.3" stroke="#95a5b8" stroke-width="2.2"/>
+<path d="M310 277.2L275 321.4" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="310" cy="277.2" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="265" y="327.4" text-anchor="end" fill="#394b61" font-weight="700">80.05%</text>
+<text x="182" y="327.4" text-anchor="end" fill="#394b61" font-weight="400">Claude Sonnet 5.5</text>
+<path d="M490 271.3L525 309.8" stroke="#95a5b8" stroke-width="1.5"/>
+<circle cx="490" cy="271.3" r="3.6" fill="#394b61" stroke="white" stroke-width="1"/>
+<text x="535" y="315.8" text-anchor="start" fill="#394b61" font-weight="700">80.51%</text>
+<text x="618" y="315.8" text-anchor="start" fill="#394b61" font-weight="400">Claude Sonnet 5.5</text>
+<path d="M310 99.6L490 390.8" stroke="#b33727" stroke-width="4"/>
+<path d="M310 99.6L275 103.6" stroke="#b33727" stroke-width="1.5"/>
+<circle cx="310" cy="99.6" r="4.8" fill="#b33727" stroke="white" stroke-width="1"/>
+<text x="265" y="109.6" text-anchor="end" fill="#b33727" font-weight="700">93.92%</text>
+<text x="182" y="109.6" text-anchor="end" fill="#b33727" font-weight="700">GPT-5.6-Sol</text>
+<path d="M490 390.8L525 390.8" stroke="#b33727" stroke-width="1.5"/>
+<circle cx="490" cy="390.8" r="4.8" fill="#b33727" stroke="white" stroke-width="1"/>
+<text x="535" y="396.8" text-anchor="start" fill="#b33727" font-weight="700">71.17%</text>
+<text x="618" y="396.8" text-anchor="start" fill="#b33727" font-weight="700">GPT-5.6-Sol</text>
+</g></svg>

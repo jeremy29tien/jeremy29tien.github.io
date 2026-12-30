@@ -1,0 +1,129 @@
+{% assign report = site.data.gofaibench %}
+{% assign figures = '/assets/blog/gofaibench/leaderboard/' | relative_url %}
+<div class="gofai-board">
+  <p class="lb-intro">
+    The overview compares each task’s best agent on test with its strong ML baseline. Open a task for the full rankings, validation scores, token
+    counts and plots.
+  </p>
+  {% for section in report.sections %}
+    <div class="lb-group">
+      <div class="lb-grid lb-head" aria-hidden="true">
+        <b>{{ section.name }}</b><span>Best agent</span><span>Test</span><span>Strong ML</span><span>Δ</span>
+      </div>
+      {% for board in section.boards %}
+        <details class="lb-task" data-task="{{ board.id }}" data-prompt="{{ board.variant }}">
+          <summary class="lb-grid">
+            <span class="lb-task-name">
+              {{- board.title -}}
+              {%- if board.variant == 'learning' %}
+                <small>Relaxed</small>
+              {%- endif -%}
+            </span>
+            <span class="lb-leader">{{ board.leader | escape }}</span>
+            <span class="lb-test"><span class="sr-only">Test </span>{{ board.best }}</span>
+            <span class="lb-ml"><span class="sr-only">Strong ML </span>{{ board.strong }}</span>
+            <span class="lb-gap{% if board.ahead %} lb-ahead{% endif %}"><span class="sr-only">Difference </span>{{ board.delta }}</span>
+          </summary>
+          <div class="lb-body">
+            <p class="lb-metric">
+              {{ board.metric }} &middot; {{ board.direction }} is better
+              {%- if board.id == 'cifar10' %}
+                &middot; {% if board.variant == 'learning' %}Relaxed prompt{% else %}Original prompt{% endif -%}
+              {%- endif %}
+            </p>
+            <table aria-label="{{ board.title }} test ranking, {{ board.variant }} prompt">
+              <thead>
+                <tr>
+                  <th scope="col">Rank</th>
+                  <th scope="col">Model or baseline</th>
+                  <th scope="col">Test</th>
+                  <th scope="col">Validation</th>
+                  <th scope="col">
+                    Δ{% if board.metric == 'Accuracy' %} (pp){% endif %}
+                  </th>
+                  <th scope="col">Tokens</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for row in board.rows %}
+                  <tr
+                    {% if row.rank == 1 %}
+                      class="lb-first"
+                    {% endif %}
+                  >
+                    <td>{{ row.rank }}</td>
+                    <th scope="row">
+                      {{ row.name }}
+                      <small>{{ row.role }}</small>
+                    </th>
+                    <td data-label="Test">{{ row.test }}</td>
+                    <td data-label="Validation">{{ row.validation }}</td>
+                    <td data-label="Δ{% if board.metric == 'Accuracy' %} (pp){% endif %}">{{ row.delta }}</td>
+                    <td data-label="Tokens">{{ row.tokens }}</td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+            {% case board.id %}
+              {% when 'adult' %}
+                <p class="lb-note">
+                  An earlier GPT-6-Astra run stopped with an error after 17,402,643 tokens. Its saved submission scored 87.56% on validation and
+                  87.43% on test. Only the completed rerun is ranked.
+                </p>
+              {% when 'snli' %}
+                <p class="lb-note">
+                  The hypothesis-only MLP control scored 66.13% on test. The ranked models could use both the premise and hypothesis.
+                </p>
+              {% when 'dry_bean' %}
+                <p class="lb-note">We selected the RBF SVM on validation. The other candidate, CatBoost, scored 92.83% on test.</p>
+              {% when 'letter' %}
+                <p class="lb-note">We selected the RBF SVM on validation. The other candidate, CatBoost, scored 96.33% on test.</p>
+              {% when 'har' %}
+                <p class="lb-note">CatBoost won on validation. The other candidate, an RBF SVM, tied GPT-6.1-Sol at 94.77% on test.</p>
+            {% endcase %}
+            {% for plot in board.plots %}
+              <details class="lb-plot">
+                <summary>{{ plot.split }} scores vs. tokens</summary>
+                <img
+                  src="{{ figures }}{{ plot.file }}"
+                  alt="{{ board.title }}{% if board.variant == 'learning' %}, relaxed prompt{% endif %}. {{ plot.split }} {{ board.metric | downcase }} by token budget, with measured baselines."
+                  loading="lazy"
+                  data-zoomable
+                  width="1060"
+                  height="630"
+                >
+              </details>
+            {% endfor %}
+          </div>
+        </details>
+      {% endfor %}
+    </div>
+  {% endfor %}
+  <p class="lb-key">
+    Δ is the test score minus the strong ML score, computed before rounding. Accuracy differences are in percentage points. Lower perplexity is better
+    on PTB. Returns are averaged over 100 test episodes.
+  </p>
+  <details class="lb-methods">
+    <summary>How we ranked the runs</summary>
+    <p>
+      For each completed run, we chose the submission with the best validation score. We ranked submissions within each task and prompt using
+      unrounded test scores. Ties share a rank. On CartPole, both agents and PPO got the maximum return of 500.
+    </p>
+    <p>
+      We report one completed run per agent, task and prompt combination. The 44 standard runs use both GOFAI restrictions. The two relaxed-prompt
+      runs share the same CIFAR-10 baselines. Across tasks there are 34 distinct reference results, including the random policies. The strong ML
+      baseline can score below a simpler one on test.
+    </p>
+    <p>
+      Each agent had a 50M-token budget. We report actual usage, including cached input, reasoning, resumed sessions and any overshoot. The dots in
+      the plots show checkpoints and the diamonds show final submissions. The rankings exclude interrupted attempts and runs with earlier prompts.
+    </p>
+  </details>
+  <div class="lb-footer">
+    <span>Results through {{ report.date }}</span>
+    <span
+      ><a href="{{ figures }}rankings.csv" download="gofaibench-rankings.csv">Rankings (CSV)</a> &nbsp;·&nbsp;
+      <a href="{{ figures }}token-scores.csv" download="gofaibench-token-scores.csv">Token scores (CSV)</a></span
+    >
+  </div>
+</div>

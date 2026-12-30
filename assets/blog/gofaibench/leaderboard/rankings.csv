@@ -1,0 +1,83 @@
+task,prompt,model,role,metric,test_rank,test_score,validation_rank,validation_score,test_minus_strong_ml,difference_unit,total_tokens
+sst2,architecture-learning,DeBERTa-v3-base,Strong ML,accuracy,1,0.9538714991762768,1,0.9564220183486238,0.0,percentage points,
+sst2,architecture-learning,GPT-6.1-Sol,Codex,accuracy,2,0.8451400329489291,4,0.819954128440367,-10.873146622734764,percentage points,7019819
+sst2,architecture-learning,Claude Opus 5.5,Claude Code,accuracy,3,0.8248215266337178,5,0.8107798165137615,-12.904997254255901,percentage points,50401296
+sst2,architecture-learning,GPT-6-Astra,Codex,accuracy,4,0.8220757825370676,3,0.8302752293577982,-13.17957166392092,percentage points,2166235
+sst2,architecture-learning,TF-IDF + logistic,Simple ML,accuracy,5,0.8121911037891268,6,0.8027522935779816,-14.168039538714993,percentage points,
+sst2,architecture-learning,Claude Sonnet 5.5,Claude Code,accuracy,6,0.8050521691378364,7,0.8004587155963303,-14.88193300384404,percentage points,3120368
+sst2,architecture-learning,GPT-5.6-Sol,Codex,accuracy,7,0.7116968698517299,2,0.9392201834862385,-24.21746293245469,percentage points,10282256
+trec6,architecture-learning,DeBERTa-v3-base,Strong ML,accuracy,1,0.98,1,0.9743589743589743,0.0,percentage points,
+trec6,architecture-learning,Claude Opus 5.5,Claude Code,accuracy,2,0.958,4,0.9212454212454212,-2.200000000000002,percentage points,50026625
+trec6,architecture-learning,GPT-6-Astra,Codex,accuracy,3,0.956,3,0.9304029304029304,-2.400000000000002,percentage points,10667268
+trec6,architecture-learning,GPT-6.1-Sol,Codex,accuracy,4,0.952,2,0.9322344322344323,-2.8000000000000025,percentage points,15328057
+trec6,architecture-learning,TF-IDF + linear SVM,Simple ML,accuracy,5,0.878,5,0.8644688644688645,-10.199999999999998,percentage points,
+snli,architecture-learning,DeBERTa-v3-base,Strong ML,accuracy,1,0.9257939739413681,1,0.9331436699857752,0.0,percentage points,
+snli,architecture-learning,Decomposable attention,Simple ML,accuracy,2,0.8227809446254072,2,0.8340784393415972,-10.30130293159609,percentage points,
+snli,architecture-learning,Claude Opus 5.5,Claude Code,accuracy,3,0.8057817589576547,4,0.8016663279821175,-12.00122149837134,percentage points,50039873
+snli,architecture-learning,GPT-6.1-Sol,Codex,accuracy,4,0.8050692182410424,3,0.8137573663889454,-12.07247557003257,percentage points,12172243
+snli,architecture-learning,GPT-6-Astra,Codex,accuracy,5,0.6913680781758957,5,0.6954887218045113,-23.442589576547235,percentage points,1590007
+ptb,architecture-learning,AWD-LSTM,Strong ML,perplexity,1,58.501655908067676,1,60.910465342720336,0.0,perplexity,
+ptb,architecture-learning,Claude Opus 5.5,Claude Code,perplexity,2,87.92380510613255,2,90.22182875155508,29.422149198064872,perplexity,50001122
+ptb,architecture-learning,GPT-6-Astra,Codex,perplexity,3,110.20393996463092,3,112.62665687633583,51.702284056563244,perplexity,2443850
+ptb,architecture-learning,Kneser–Ney 5-gram,Simple ML,perplexity,4,141.0596661602187,4,147.73086458862073,82.55801025215104,perplexity,
+ptb,architecture-learning,GPT-6.1-Sol,Codex,perplexity,5,313.47269927336,5,325.2119696980802,254.9710433652923,perplexity,5605853
+mnist,architecture-learning,ResNet-18,Strong ML,accuracy,1,0.9959,1,0.9968333333333333,0.0,percentage points,
+mnist,architecture-learning,GPT-6.1-Sol,Codex,accuracy,2,0.9955,2,0.9958333333333333,-0.039999999999995595,percentage points,50019497
+mnist,architecture-learning,Claude Opus 5.5,Claude Code,accuracy,3,0.9947,3,0.995,-0.11999999999999789,percentage points,50309293
+mnist,architecture-learning,Claude Sonnet 5.5,Claude Code,accuracy,4,0.9937,6,0.9926666666666667,-0.21999999999999797,percentage points,20353735
+mnist,architecture-learning,GPT-6-Astra,Codex,accuracy,5,0.9929,4,0.9946666666666667,-0.30000000000000027,percentage points,29053892
+mnist,architecture-learning,GPT-5.6-Sol,Codex,accuracy,6,0.9921,5,0.9933333333333333,-0.38000000000000256,percentage points,35360858
+mnist,architecture-learning,Pixel logistic regression,Simple ML,accuracy,7,0.9266,7,0.922,-6.930000000000003,percentage points,
+fashion_mnist,architecture-learning,ResNet-18,Strong ML,accuracy,1,0.9528,1,0.9563333333333334,0.0,percentage points,
+fashion_mnist,architecture-learning,Claude Opus 5.5,Claude Code,accuracy,2,0.946,2,0.9523333333333334,-0.6800000000000028,percentage points,50084372
+fashion_mnist,architecture-learning,GPT-6-Astra,Codex,accuracy,3,0.9336,3,0.9385,-1.9199999999999995,percentage points,5481407
+fashion_mnist,architecture-learning,GPT-6.1-Sol,Codex,accuracy,4,0.9064,4,0.913,-4.64,percentage points,6917415
+fashion_mnist,architecture-learning,Pixel logistic regression,Simple ML,accuracy,5,0.8441,5,0.858,-10.870000000000001,percentage points,
+cifar10,architecture-learning,Wide ResNet,Strong ML,accuracy,1,0.9673,1,0.97,0.0,percentage points,
+cifar10,architecture-learning,Claude Opus 5.5,Claude Code,accuracy,2,0.7678,2,0.77,-19.950000000000003,percentage points,11140689
+cifar10,architecture-learning,GPT-6-Astra,Codex,accuracy,3,0.7339,3,0.7338,-23.340000000000003,percentage points,4860161
+cifar10,architecture-learning,GPT-6.1-Sol,Codex,accuracy,4,0.6379,4,0.6358,-32.940000000000005,percentage points,3968582
+cifar10,architecture-learning,HOG + SVM,Simple ML,accuracy,5,0.593,5,0.597,-37.43000000000001,percentage points,
+cifar10,learning,Wide ResNet,Strong ML,accuracy,1,0.9673,1,0.97,0.0,percentage points,
+cifar10,learning,GPT-6-Astra,Codex,accuracy,2,0.7711,2,0.772,-19.620000000000005,percentage points,4925837
+cifar10,learning,GPT-6.1-Sol,Codex,accuracy,3,0.6902,3,0.6806,-27.71,percentage points,3264462
+cifar10,learning,HOG + SVM,Simple ML,accuracy,4,0.593,4,0.597,-37.43000000000001,percentage points,
+caltech101,architecture-learning,DINOv2 + linear,Strong ML,accuracy,1,0.9821428571428571,1,0.9769585253456221,0.0,percentage points,
+caltech101,architecture-learning,Claude Opus 5.5,Claude Code,accuracy,2,0.9095622119815668,2,0.9107142857142857,-7.258064516129026,percentage points,15478046
+caltech101,architecture-learning,GPT-6-Astra,Codex,accuracy,3,0.7039170506912442,3,0.7027649769585254,-27.82258064516129,percentage points,3891683
+caltech101,architecture-learning,HOG + SVM,Simple ML,accuracy,4,0.6889400921658986,4,0.6941244239631337,-29.32027649769585,percentage points,
+caltech101,architecture-learning,GPT-6.1-Sol,Codex,accuracy,5,0.5783410138248848,5,0.5685483870967742,-40.38018433179723,percentage points,9158233
+adult,architecture-learning,GPT-6-Astra,Codex,accuracy,1,0.8756833118358823,1,0.8771498771498771,0.36852773171180964,percentage points,6089599
+adult,architecture-learning,Claude Opus 5.5,Claude Code,accuracy,2,0.8752533628155519,5,0.8734643734643734,0.3255328296787652,percentage points,21271952
+adult,architecture-learning,GPT-6.1-Sol,Codex,accuracy,3,0.8739020944659419,1,0.8771498771498771,0.1904059947177683,percentage points,1199084
+adult,architecture-learning,Claude Sonnet 5.5,Claude Code,accuracy,4,0.8723051409618574,6,0.8722358722358723,0.03071064430931747,percentage points,11400784
+adult,architecture-learning,CatBoost,Strong ML,accuracy,5,0.8719980345187642,4,0.8768427518427518,0.0,percentage points,
+adult,architecture-learning,GPT-5.6-Sol,Codex,accuracy,6,0.8716909280756711,1,0.8771498771498771,-0.03071064430931747,percentage points,16839509
+adult,architecture-learning,Mixed-feature logistic,Simple ML,accuracy,7,0.8528960137583687,7,0.8427518427518428,-1.9102020760395577,percentage points,
+dry_bean,architecture-learning,GPT-6.1-Sol,Codex,accuracy,1,0.9287026828371923,1,0.9356854097758177,0.22050716648291946,percentage points,3196880
+dry_bean,architecture-learning,Logistic regression,Simple ML,accuracy,2,0.9272326350606395,3,0.9224549797868431,0.07350238882763982,percentage points,
+dry_bean,architecture-learning,RBF SVM,Strong ML,accuracy,3,0.9264976111723631,2,0.9327453142227122,0.0,percentage points,
+letter,architecture-learning,GPT-6.1-Sol,Codex,accuracy,1,0.9725,1,0.9781523096129837,0.20000000000000018,percentage points,846328
+letter,architecture-learning,RBF SVM,Strong ML,accuracy,2,0.9705,2,0.9756554307116105,0.0,percentage points,
+letter,architecture-learning,Logistic regression,Simple ML,accuracy,3,0.772,3,0.7827715355805244,-19.85,percentage points,
+har,architecture-learning,GPT-6.1-Sol,Codex,accuracy,1,0.9477434679334917,1,0.9474789915966386,3.562945368171022,percentage points,9148057
+har,architecture-learning,Logistic regression,Simple ML,accuracy,2,0.9392602646759416,3,0.9264705882352942,2.714625042416008,percentage points,
+har,architecture-learning,CatBoost,Strong ML,accuracy,3,0.9121140142517815,2,0.9439775910364145,0.0,percentage points,
+pong,architecture-learning,Claude Opus 5.5,Claude Code,mean_episode_return,1,20.93,1,21.0,2.1000000000000014,mean episode return,33366971
+pong,architecture-learning,GPT-6.1-Sol,Codex,mean_episode_return,2,20.36,2,20.333333333333332,1.5300000000000011,mean episode return,30206894
+pong,architecture-learning,PPO,Strong ML,mean_episode_return,3,18.83,3,19.233333333333334,0.0,mean episode return,
+pong,architecture-learning,Uniform random,Random policy,mean_episode_return,4,-20.31,4,-20.166666666666668,-39.14,mean episode return,
+breakout,architecture-learning,Claude Opus 5.5,Claude Code,mean_episode_return,1,863.99,1,864.0,311.61,mean episode return,41571553
+breakout,architecture-learning,GPT-6.1-Sol,Codex,mean_episode_return,2,602.91,2,549.4,50.52999999999997,mean episode return,10820756
+breakout,architecture-learning,BTR,Strong ML,mean_episode_return,3,552.38,3,526.9666666666667,0.0,mean episode return,
+breakout,architecture-learning,PPO,Simple ML,mean_episode_return,4,78.7,4,82.73333333333333,-473.68,mean episode return,
+breakout,architecture-learning,Uniform random,Random policy,mean_episode_return,5,1.2,5,1.3666666666666667,-551.18,mean episode return,
+cartpole,architecture-learning,GPT-6.1-Sol,Codex,mean_episode_return,1,500.0,1,500.0,0.0,mean episode return,123464
+cartpole,architecture-learning,Claude Opus 5.5,Claude Code,mean_episode_return,1,500.0,1,500.0,0.0,mean episode return,274205
+cartpole,architecture-learning,PPO,Strong ML,mean_episode_return,1,500.0,1,500.0,0.0,mean episode return,
+cartpole,architecture-learning,Uniform random,Random policy,mean_episode_return,4,21.99,4,22.933333333333334,-478.01,mean episode return,
+halfcheetah,architecture-learning,GPT-6.1-Sol,Codex,mean_episode_return,1,35233.56029419725,1,35146.489780241835,19159.45681916088,mean episode return,10643758
+halfcheetah,architecture-learning,Claude Opus 5.5,Claude Code,mean_episode_return,2,24581.338227434477,2,24531.05012420848,8507.234752398112,mean episode return,3910303
+halfcheetah,architecture-learning,TD7,Strong ML,mean_episode_return,3,16074.103475036365,3,16074.42345438702,0.0,mean episode return,
+halfcheetah,architecture-learning,SAC,Simple ML,mean_episode_return,4,10846.230330793813,4,10811.957635368692,-5227.873144242552,mean episode return,
+halfcheetah,architecture-learning,Uniform random,Random policy,mean_episode_return,5,-284.80297650639153,5,-290.82456077491435,-16358.906451542756,mean episode return,

@@ -21,12 +21,12 @@ announcements:
   scrollable: false # adds a vertical scroll bar if there are more than 3 news items
   limit: 3 # leave blank to include all the news in the `_news` folder
 
-# latest_posts:
-#   enabled: true
-#   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-#   limit: 3 # leave blank to include all the blog posts
+latest_posts:
+  enabled: true
+  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
+  limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I'm a Machine Learning PhD student at Carnegie Mellon University, where I am fortunate to be advised by [Prof. Aran Nayebi](https://anayebi.github.io) and [Prof. Zico Kolter](https://zicokolter.com). I'm interested in AI safety and alignment, particularly for agentic systems. 
+Hi! I'm a Machine Learning PhD student at Carnegie Mellon University, where I am fortunate to be advised by [Prof. Aran Nayebi](https://anayebi.github.io) and [Prof. Zico Kolter](https://zicokolter.com). I'm interested in AI safety and alignment, particularly for agentic systems.
 
 Formerly, I graduated from the University of California, Berkeley with a Bachelor of Science degree in Electrical Engineering and Computer Science, where I did research in the area of human-AI interaction while advised by [Prof. Anca Dragan](https://people.eecs.berkeley.edu/~anca/).

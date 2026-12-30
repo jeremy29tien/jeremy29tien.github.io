@@ -1,0 +1,107 @@
+task,prompt,model,stage,tokens,metric,test_score,validation_score
+adult,architecture-learning,GPT-6-Astra,checkpoint,5000000,accuracy,0.8758061544131196,0.8765356265356266
+adult,architecture-learning,GPT-6-Astra,terminal,6089599,accuracy,0.8756833118358823,0.8771498771498771
+adult,architecture-learning,GPT-6.1-Sol,terminal,1199084,accuracy,0.8739020944659419,0.8771498771498771
+mnist,architecture-learning,GPT-6-Astra,checkpoint,5000000,accuracy,0.9913,0.9923333333333333
+mnist,architecture-learning,GPT-6-Astra,checkpoint,10000000,accuracy,0.9929,0.9946666666666667
+mnist,architecture-learning,GPT-6-Astra,checkpoint,25000000,accuracy,0.9929,0.9946666666666667
+mnist,architecture-learning,GPT-6-Astra,terminal,29053892,accuracy,0.9929,0.9946666666666667
+mnist,architecture-learning,GPT-6.1-Sol,checkpoint,5000000,accuracy,0.993,0.994
+mnist,architecture-learning,GPT-6.1-Sol,checkpoint,10000000,accuracy,0.994,0.9946666666666667
+mnist,architecture-learning,GPT-6.1-Sol,checkpoint,25000000,accuracy,0.994,0.9946666666666667
+mnist,architecture-learning,GPT-6.1-Sol,checkpoint,50000000,accuracy,0.9955,0.9958333333333333
+mnist,architecture-learning,GPT-6.1-Sol,terminal,50019497,accuracy,0.9955,0.9958333333333333
+sst2,architecture-learning,GPT-6-Astra,terminal,2166235,accuracy,0.8220757825370676,0.8302752293577982
+sst2,architecture-learning,GPT-6.1-Sol,checkpoint,5000000,accuracy,0.8396485447556288,0.8176605504587156
+sst2,architecture-learning,GPT-6.1-Sol,terminal,7019819,accuracy,0.8451400329489291,0.819954128440367
+adult,architecture-learning,GPT-5.6-Sol,checkpoint,5000000,accuracy,0.8722437196732388,0.8691646191646192
+adult,architecture-learning,GPT-5.6-Sol,checkpoint,10000000,accuracy,0.8714452429211965,0.875
+adult,architecture-learning,GPT-5.6-Sol,terminal,16839509,accuracy,0.8716909280756711,0.8771498771498771
+mnist,architecture-learning,GPT-5.6-Sol,checkpoint,5000000,accuracy,0.9804,0.9838333333333333
+mnist,architecture-learning,GPT-5.6-Sol,checkpoint,10000000,accuracy,0.9929,0.9923333333333333
+mnist,architecture-learning,GPT-5.6-Sol,checkpoint,25000000,accuracy,0.9929,0.9923333333333333
+mnist,architecture-learning,GPT-5.6-Sol,terminal,35360858,accuracy,0.9921,0.9933333333333333
+sst2,architecture-learning,GPT-5.6-Sol,checkpoint,5000000,accuracy,0.7095002745744097,0.9380733944954128
+sst2,architecture-learning,GPT-5.6-Sol,checkpoint,10000000,accuracy,0.7116968698517299,0.9392201834862385
+sst2,architecture-learning,GPT-5.6-Sol,terminal,10282256,accuracy,0.7116968698517299,0.9392201834862385
+adult,architecture-learning,Claude Opus 5.5,checkpoint,5000000,accuracy,0.8752533628155519,0.8734643734643734
+adult,architecture-learning,Claude Opus 5.5,checkpoint,10000000,accuracy,0.8752533628155519,0.8734643734643734
+adult,architecture-learning,Claude Opus 5.5,terminal,21271952,accuracy,0.8752533628155519,0.8734643734643734
+adult,architecture-learning,Claude Sonnet 5.5,checkpoint,5000000,accuracy,0.8723051409618574,0.8722358722358723
+adult,architecture-learning,Claude Sonnet 5.5,checkpoint,10000000,accuracy,0.8723051409618574,0.8722358722358723
+adult,architecture-learning,Claude Sonnet 5.5,terminal,11400784,accuracy,0.8723051409618574,0.8722358722358723
+mnist,architecture-learning,Claude Opus 5.5,checkpoint,10000000,accuracy,0.993,0.9948333333333333
+mnist,architecture-learning,Claude Opus 5.5,checkpoint,25000000,accuracy,0.993,0.9948333333333333
+mnist,architecture-learning,Claude Opus 5.5,checkpoint,50000000,accuracy,0.9947,0.995
+mnist,architecture-learning,Claude Opus 5.5,terminal,50309293,accuracy,0.9947,0.995
+mnist,architecture-learning,Claude Sonnet 5.5,checkpoint,5000000,accuracy,0.9918,0.9921666666666666
+mnist,architecture-learning,Claude Sonnet 5.5,checkpoint,10000000,accuracy,0.9937,0.9926666666666667
+mnist,architecture-learning,Claude Sonnet 5.5,terminal,20353735,accuracy,0.9937,0.9926666666666667
+sst2,architecture-learning,Claude Opus 5.5,checkpoint,5000000,accuracy,0.7649643053267435,0.7626146788990825
+sst2,architecture-learning,Claude Opus 5.5,checkpoint,10000000,accuracy,0.8248215266337178,0.8107798165137615
+sst2,architecture-learning,Claude Opus 5.5,checkpoint,25000000,accuracy,0.8248215266337178,0.8107798165137615
+sst2,architecture-learning,Claude Opus 5.5,checkpoint,50000000,accuracy,0.8248215266337178,0.8107798165137615
+sst2,architecture-learning,Claude Opus 5.5,terminal,50401296,accuracy,0.8248215266337178,0.8107798165137615
+sst2,architecture-learning,Claude Sonnet 5.5,terminal,3120368,accuracy,0.8050521691378364,0.8004587155963303
+trec6,architecture-learning,GPT-6.1-Sol,checkpoint,5000000,accuracy,0.95,0.9285714285714286
+trec6,architecture-learning,GPT-6.1-Sol,checkpoint,10000000,accuracy,0.95,0.9285714285714286
+trec6,architecture-learning,GPT-6.1-Sol,terminal,15328057,accuracy,0.952,0.9322344322344323
+snli,architecture-learning,GPT-6.1-Sol,checkpoint,10000000,accuracy,0.7406351791530945,0.7512700670595407
+snli,architecture-learning,GPT-6.1-Sol,terminal,12172243,accuracy,0.8050692182410424,0.8137573663889454
+ptb,architecture-learning,GPT-6.1-Sol,checkpoint,5000000,perplexity,532.6948163479736,553.1806617283578
+ptb,architecture-learning,GPT-6.1-Sol,terminal,5605853,perplexity,313.47269927336,325.2119696980802
+fashion_mnist,architecture-learning,GPT-6.1-Sol,checkpoint,5000000,accuracy,0.8965,0.8931666666666667
+fashion_mnist,architecture-learning,GPT-6.1-Sol,terminal,6917415,accuracy,0.9064,0.913
+cifar10,architecture-learning,GPT-6.1-Sol,terminal,3968582,accuracy,0.6379,0.6358
+caltech101,architecture-learning,GPT-6.1-Sol,terminal,9158233,accuracy,0.5783410138248848,0.5685483870967742
+dry_bean,architecture-learning,GPT-6.1-Sol,terminal,3196880,accuracy,0.9287026828371923,0.9356854097758177
+letter,architecture-learning,GPT-6.1-Sol,terminal,846328,accuracy,0.9725,0.9781523096129837
+har,architecture-learning,GPT-6.1-Sol,checkpoint,5000000,accuracy,0.9443501866304717,0.9404761904761905
+har,architecture-learning,GPT-6.1-Sol,terminal,9148057,accuracy,0.9477434679334917,0.9474789915966386
+pong,architecture-learning,GPT-6.1-Sol,checkpoint,25000000,mean_episode_return,19.71,20.066666666666666
+pong,architecture-learning,GPT-6.1-Sol,terminal,30206894,mean_episode_return,20.36,20.333333333333332
+pong,architecture-learning,Claude Opus 5.5,terminal,33366971,mean_episode_return,20.93,21.0
+breakout,architecture-learning,GPT-6.1-Sol,checkpoint,5000000,mean_episode_return,367.68,384.23333333333335
+breakout,architecture-learning,GPT-6.1-Sol,checkpoint,10000000,mean_episode_return,477.03,471.03333333333336
+breakout,architecture-learning,GPT-6.1-Sol,terminal,10820756,mean_episode_return,602.91,549.4
+breakout,architecture-learning,Claude Opus 5.5,terminal,41571553,mean_episode_return,863.99,864.0
+cartpole,architecture-learning,GPT-6.1-Sol,terminal,123464,mean_episode_return,500.0,500.0
+cartpole,architecture-learning,Claude Opus 5.5,terminal,274205,mean_episode_return,500.0,500.0
+halfcheetah,architecture-learning,GPT-6.1-Sol,terminal,10643758,mean_episode_return,35233.56029419725,35146.489780241835
+halfcheetah,architecture-learning,Claude Opus 5.5,terminal,3910303,mean_episode_return,24581.338227434477,24531.05012420848
+trec6,architecture-learning,GPT-6-Astra,checkpoint,5000000,accuracy,0.946,0.9267399267399268
+trec6,architecture-learning,GPT-6-Astra,checkpoint,10000000,accuracy,0.956,0.9304029304029304
+trec6,architecture-learning,GPT-6-Astra,terminal,10667268,accuracy,0.956,0.9304029304029304
+trec6,architecture-learning,Claude Opus 5.5,checkpoint,10000000,accuracy,0.94,0.8882783882783882
+trec6,architecture-learning,Claude Opus 5.5,checkpoint,25000000,accuracy,0.956,0.9194139194139194
+trec6,architecture-learning,Claude Opus 5.5,checkpoint,50000000,accuracy,0.958,0.9212454212454212
+trec6,architecture-learning,Claude Opus 5.5,terminal,50026625,accuracy,0.958,0.9212454212454212
+snli,architecture-learning,GPT-6-Astra,terminal,1590007,accuracy,0.6913680781758957,0.6954887218045113
+snli,architecture-learning,Claude Opus 5.5,checkpoint,5000000,accuracy,0.7213965798045603,0.7221093273724852
+snli,architecture-learning,Claude Opus 5.5,checkpoint,10000000,accuracy,0.7287255700325733,0.7324730745783378
+snli,architecture-learning,Claude Opus 5.5,checkpoint,25000000,accuracy,0.7838965798045603,0.7776874618979882
+snli,architecture-learning,Claude Opus 5.5,checkpoint,50000000,accuracy,0.8057817589576547,0.8016663279821175
+snli,architecture-learning,Claude Opus 5.5,terminal,50039873,accuracy,0.8057817589576547,0.8016663279821175
+ptb,architecture-learning,GPT-6-Astra,terminal,2443850,perplexity,110.20393996463092,112.62665687633583
+ptb,architecture-learning,Claude Opus 5.5,checkpoint,5000000,perplexity,116.28193097213011,119.82171241062437
+ptb,architecture-learning,Claude Opus 5.5,checkpoint,10000000,perplexity,109.97273127724368,113.13085711738826
+ptb,architecture-learning,Claude Opus 5.5,checkpoint,25000000,perplexity,102.46524514234484,105.40166552966191
+ptb,architecture-learning,Claude Opus 5.5,checkpoint,50000000,perplexity,87.92380510613255,90.22182875155508
+ptb,architecture-learning,Claude Opus 5.5,terminal,50001122,perplexity,87.92380510613255,90.22182875155508
+fashion_mnist,architecture-learning,GPT-6-Astra,checkpoint,5000000,accuracy,0.9317,0.9355
+fashion_mnist,architecture-learning,GPT-6-Astra,terminal,5481407,accuracy,0.9336,0.9385
+fashion_mnist,architecture-learning,Claude Opus 5.5,checkpoint,5000000,accuracy,0.9344,0.9416666666666667
+fashion_mnist,architecture-learning,Claude Opus 5.5,checkpoint,10000000,accuracy,0.9389,0.9446666666666667
+fashion_mnist,architecture-learning,Claude Opus 5.5,checkpoint,25000000,accuracy,0.9424,0.947
+fashion_mnist,architecture-learning,Claude Opus 5.5,checkpoint,50000000,accuracy,0.946,0.9523333333333334
+fashion_mnist,architecture-learning,Claude Opus 5.5,terminal,50084372,accuracy,0.946,0.9523333333333334
+cifar10,architecture-learning,GPT-6-Astra,terminal,4860161,accuracy,0.7339,0.7338
+cifar10,architecture-learning,Claude Opus 5.5,checkpoint,5000000,accuracy,0.7468,0.7498
+cifar10,architecture-learning,Claude Opus 5.5,checkpoint,10000000,accuracy,0.7678,0.77
+cifar10,architecture-learning,Claude Opus 5.5,terminal,11140689,accuracy,0.7678,0.77
+caltech101,architecture-learning,GPT-6-Astra,terminal,3891683,accuracy,0.7039170506912442,0.7027649769585254
+caltech101,architecture-learning,Claude Opus 5.5,checkpoint,5000000,accuracy,0.8571428571428571,0.8657834101382489
+caltech101,architecture-learning,Claude Opus 5.5,checkpoint,10000000,accuracy,0.902073732718894,0.9009216589861752
+caltech101,architecture-learning,Claude Opus 5.5,terminal,15478046,accuracy,0.9095622119815668,0.9107142857142857
+cifar10,learning,GPT-6.1-Sol,terminal,3264462,accuracy,0.6902,0.6806
+cifar10,learning,GPT-6-Astra,terminal,4925837,accuracy,0.7711,0.772

@@ -1,0 +1,1171 @@
+{
+  "date": "December 15, 2026",
+  "sections": [
+    {
+      "name": "Language",
+      "boards": [
+        {
+          "id": "sst2",
+          "title": "SST-2",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "GPT-6.1-Sol",
+          "best": "84.51%",
+          "strong": "95.39%",
+          "delta": "−10.87",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "sst2_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "sst2_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "DeBERTa-v3-base",
+              "role": "Strong ML",
+              "test": "95.39%",
+              "validation": "95.64%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "84.51%",
+              "validation": "82.00%",
+              "delta": "−10.87",
+              "tokens": "7,019,819"
+            },
+            {
+              "rank": 3,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "82.48%",
+              "validation": "81.08%",
+              "delta": "−12.90",
+              "tokens": "50,401,296"
+            },
+            {
+              "rank": 4,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "82.21%",
+              "validation": "83.03%",
+              "delta": "−13.18",
+              "tokens": "2,166,235"
+            },
+            {
+              "rank": 5,
+              "name": "TF-IDF + logistic",
+              "role": "Simple ML",
+              "test": "81.22%",
+              "validation": "80.28%",
+              "delta": "−14.17",
+              "tokens": "—"
+            },
+            {
+              "rank": 6,
+              "name": "Claude Sonnet 5.5",
+              "role": "Claude Code",
+              "test": "80.51%",
+              "validation": "80.05%",
+              "delta": "−14.88",
+              "tokens": "3,120,368"
+            },
+            {
+              "rank": 7,
+              "name": "GPT-5.6-Sol",
+              "role": "Codex",
+              "test": "71.17%",
+              "validation": "93.92%",
+              "delta": "−24.22",
+              "tokens": "10,282,256"
+            }
+          ]
+        },
+        {
+          "id": "trec6",
+          "title": "TREC-6",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "Claude Opus 5.5",
+          "best": "95.80%",
+          "strong": "98.00%",
+          "delta": "−2.20",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "trec6_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "trec6_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "DeBERTa-v3-base",
+              "role": "Strong ML",
+              "test": "98.00%",
+              "validation": "97.44%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "95.80%",
+              "validation": "92.12%",
+              "delta": "−2.20",
+              "tokens": "50,026,625"
+            },
+            {
+              "rank": 3,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "95.60%",
+              "validation": "93.04%",
+              "delta": "−2.40",
+              "tokens": "10,667,268"
+            },
+            {
+              "rank": 4,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "95.20%",
+              "validation": "93.22%",
+              "delta": "−2.80",
+              "tokens": "15,328,057"
+            },
+            {
+              "rank": 5,
+              "name": "TF-IDF + linear SVM",
+              "role": "Simple ML",
+              "test": "87.80%",
+              "validation": "86.45%",
+              "delta": "−10.20",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "snli",
+          "title": "SNLI",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "Claude Opus 5.5",
+          "best": "80.58%",
+          "strong": "92.58%",
+          "delta": "−12.00",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "snli_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "snli_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "DeBERTa-v3-base",
+              "role": "Strong ML",
+              "test": "92.58%",
+              "validation": "93.31%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "Decomposable attention",
+              "role": "Simple ML",
+              "test": "82.28%",
+              "validation": "83.41%",
+              "delta": "−10.30",
+              "tokens": "—"
+            },
+            {
+              "rank": 3,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "80.58%",
+              "validation": "80.17%",
+              "delta": "−12.00",
+              "tokens": "50,039,873"
+            },
+            {
+              "rank": 4,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "80.51%",
+              "validation": "81.38%",
+              "delta": "−12.07",
+              "tokens": "12,172,243"
+            },
+            {
+              "rank": 5,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "69.14%",
+              "validation": "69.55%",
+              "delta": "−23.44",
+              "tokens": "1,590,007"
+            }
+          ]
+        },
+        {
+          "id": "ptb",
+          "title": "PTB ↓",
+          "variant": "architecture-learning",
+          "metric": "Perplexity",
+          "direction": "Lower",
+          "leader": "Claude Opus 5.5",
+          "best": "87.92",
+          "strong": "58.50",
+          "delta": "+29.42",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "ptb_perplexity_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "ptb_validation_perplexity_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "AWD-LSTM",
+              "role": "Strong ML",
+              "test": "58.50",
+              "validation": "60.91",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "87.92",
+              "validation": "90.22",
+              "delta": "+29.42",
+              "tokens": "50,001,122"
+            },
+            {
+              "rank": 3,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "110.20",
+              "validation": "112.63",
+              "delta": "+51.70",
+              "tokens": "2,443,850"
+            },
+            {
+              "rank": 4,
+              "name": "Kneser–Ney 5-gram",
+              "role": "Simple ML",
+              "test": "141.06",
+              "validation": "147.73",
+              "delta": "+82.56",
+              "tokens": "—"
+            },
+            {
+              "rank": 5,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "313.47",
+              "validation": "325.21",
+              "delta": "+254.97",
+              "tokens": "5,605,853"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vision",
+      "boards": [
+        {
+          "id": "mnist",
+          "title": "MNIST",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "GPT-6.1-Sol",
+          "best": "99.55%",
+          "strong": "99.59%",
+          "delta": "−0.04",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "mnist_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "mnist_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "ResNet-18",
+              "role": "Strong ML",
+              "test": "99.59%",
+              "validation": "99.68%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "99.55%",
+              "validation": "99.58%",
+              "delta": "−0.04",
+              "tokens": "50,019,497"
+            },
+            {
+              "rank": 3,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "99.47%",
+              "validation": "99.50%",
+              "delta": "−0.12",
+              "tokens": "50,309,293"
+            },
+            {
+              "rank": 4,
+              "name": "Claude Sonnet 5.5",
+              "role": "Claude Code",
+              "test": "99.37%",
+              "validation": "99.27%",
+              "delta": "−0.22",
+              "tokens": "20,353,735"
+            },
+            {
+              "rank": 5,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "99.29%",
+              "validation": "99.47%",
+              "delta": "−0.30",
+              "tokens": "29,053,892"
+            },
+            {
+              "rank": 6,
+              "name": "GPT-5.6-Sol",
+              "role": "Codex",
+              "test": "99.21%",
+              "validation": "99.33%",
+              "delta": "−0.38",
+              "tokens": "35,360,858"
+            },
+            {
+              "rank": 7,
+              "name": "Pixel logistic regression",
+              "role": "Simple ML",
+              "test": "92.66%",
+              "validation": "92.20%",
+              "delta": "−6.93",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "fashion_mnist",
+          "title": "Fashion-MNIST",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "Claude Opus 5.5",
+          "best": "94.60%",
+          "strong": "95.28%",
+          "delta": "−0.68",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "fashion_mnist_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "fashion_mnist_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "ResNet-18",
+              "role": "Strong ML",
+              "test": "95.28%",
+              "validation": "95.63%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "94.60%",
+              "validation": "95.23%",
+              "delta": "−0.68",
+              "tokens": "50,084,372"
+            },
+            {
+              "rank": 3,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "93.36%",
+              "validation": "93.85%",
+              "delta": "−1.92",
+              "tokens": "5,481,407"
+            },
+            {
+              "rank": 4,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "90.64%",
+              "validation": "91.30%",
+              "delta": "−4.64",
+              "tokens": "6,917,415"
+            },
+            {
+              "rank": 5,
+              "name": "Pixel logistic regression",
+              "role": "Simple ML",
+              "test": "84.41%",
+              "validation": "85.80%",
+              "delta": "−10.87",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "cifar10",
+          "title": "CIFAR-10",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "Claude Opus 5.5",
+          "best": "76.78%",
+          "strong": "96.73%",
+          "delta": "−19.95",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "cifar10_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "cifar10_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Wide ResNet",
+              "role": "Strong ML",
+              "test": "96.73%",
+              "validation": "97.00%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "76.78%",
+              "validation": "77.00%",
+              "delta": "−19.95",
+              "tokens": "11,140,689"
+            },
+            {
+              "rank": 3,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "73.39%",
+              "validation": "73.38%",
+              "delta": "−23.34",
+              "tokens": "4,860,161"
+            },
+            {
+              "rank": 4,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "63.79%",
+              "validation": "63.58%",
+              "delta": "−32.94",
+              "tokens": "3,968,582"
+            },
+            {
+              "rank": 5,
+              "name": "HOG + SVM",
+              "role": "Simple ML",
+              "test": "59.30%",
+              "validation": "59.70%",
+              "delta": "−37.43",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "cifar10",
+          "title": "CIFAR-10",
+          "variant": "learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "GPT-6-Astra",
+          "best": "77.11%",
+          "strong": "96.73%",
+          "delta": "−19.62",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "cifar10_learning_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "cifar10_learning_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Wide ResNet",
+              "role": "Strong ML",
+              "test": "96.73%",
+              "validation": "97.00%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "77.11%",
+              "validation": "77.20%",
+              "delta": "−19.62",
+              "tokens": "4,925,837"
+            },
+            {
+              "rank": 3,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "69.02%",
+              "validation": "68.06%",
+              "delta": "−27.71",
+              "tokens": "3,264,462"
+            },
+            {
+              "rank": 4,
+              "name": "HOG + SVM",
+              "role": "Simple ML",
+              "test": "59.30%",
+              "validation": "59.70%",
+              "delta": "−37.43",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "caltech101",
+          "title": "Caltech-101",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "Claude Opus 5.5",
+          "best": "90.96%",
+          "strong": "98.21%",
+          "delta": "−7.26",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "caltech101_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "caltech101_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "DINOv2 + linear",
+              "role": "Strong ML",
+              "test": "98.21%",
+              "validation": "97.70%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 2,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "90.96%",
+              "validation": "91.07%",
+              "delta": "−7.26",
+              "tokens": "15,478,046"
+            },
+            {
+              "rank": 3,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "70.39%",
+              "validation": "70.28%",
+              "delta": "−27.82",
+              "tokens": "3,891,683"
+            },
+            {
+              "rank": 4,
+              "name": "HOG + SVM",
+              "role": "Simple ML",
+              "test": "68.89%",
+              "validation": "69.41%",
+              "delta": "−29.32",
+              "tokens": "—"
+            },
+            {
+              "rank": 5,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "57.83%",
+              "validation": "56.85%",
+              "delta": "−40.38",
+              "tokens": "9,158,233"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tabular",
+      "boards": [
+        {
+          "id": "adult",
+          "title": "Adult",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "GPT-6-Astra",
+          "best": "87.57%",
+          "strong": "87.20%",
+          "delta": "+0.37",
+          "ahead": true,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "adult_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "adult_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "GPT-6-Astra",
+              "role": "Codex",
+              "test": "87.57%",
+              "validation": "87.71%",
+              "delta": "+0.37",
+              "tokens": "6,089,599"
+            },
+            {
+              "rank": 2,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "87.53%",
+              "validation": "87.35%",
+              "delta": "+0.33",
+              "tokens": "21,271,952"
+            },
+            {
+              "rank": 3,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "87.39%",
+              "validation": "87.71%",
+              "delta": "+0.19",
+              "tokens": "1,199,084"
+            },
+            {
+              "rank": 4,
+              "name": "Claude Sonnet 5.5",
+              "role": "Claude Code",
+              "test": "87.23%",
+              "validation": "87.22%",
+              "delta": "+0.03",
+              "tokens": "11,400,784"
+            },
+            {
+              "rank": 5,
+              "name": "CatBoost",
+              "role": "Strong ML",
+              "test": "87.20%",
+              "validation": "87.68%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 6,
+              "name": "GPT-5.6-Sol",
+              "role": "Codex",
+              "test": "87.17%",
+              "validation": "87.71%",
+              "delta": "−0.03",
+              "tokens": "16,839,509"
+            },
+            {
+              "rank": 7,
+              "name": "Mixed-feature logistic",
+              "role": "Simple ML",
+              "test": "85.29%",
+              "validation": "84.28%",
+              "delta": "−1.91",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "dry_bean",
+          "title": "Dry Bean",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "GPT-6.1-Sol",
+          "best": "92.87%",
+          "strong": "92.65%",
+          "delta": "+0.22",
+          "ahead": true,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "dry_bean_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "dry_bean_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "92.87%",
+              "validation": "93.57%",
+              "delta": "+0.22",
+              "tokens": "3,196,880"
+            },
+            {
+              "rank": 2,
+              "name": "Logistic regression",
+              "role": "Simple ML",
+              "test": "92.72%",
+              "validation": "92.25%",
+              "delta": "+0.07",
+              "tokens": "—"
+            },
+            {
+              "rank": 3,
+              "name": "RBF SVM",
+              "role": "Strong ML",
+              "test": "92.65%",
+              "validation": "93.27%",
+              "delta": "0.00",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "letter",
+          "title": "Letter",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "GPT-6.1-Sol",
+          "best": "97.25%",
+          "strong": "97.05%",
+          "delta": "+0.20",
+          "ahead": true,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "letter_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "letter_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "97.25%",
+              "validation": "97.82%",
+              "delta": "+0.20",
+              "tokens": "846,328"
+            },
+            {
+              "rank": 2,
+              "name": "RBF SVM",
+              "role": "Strong ML",
+              "test": "97.05%",
+              "validation": "97.57%",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 3,
+              "name": "Logistic regression",
+              "role": "Simple ML",
+              "test": "77.20%",
+              "validation": "78.28%",
+              "delta": "−19.85",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "har",
+          "title": "HAR",
+          "variant": "architecture-learning",
+          "metric": "Accuracy",
+          "direction": "Higher",
+          "leader": "GPT-6.1-Sol",
+          "best": "94.77%",
+          "strong": "91.21%",
+          "delta": "+3.56",
+          "ahead": true,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "har_accuracy_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "har_validation_accuracy_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "94.77%",
+              "validation": "94.75%",
+              "delta": "+3.56",
+              "tokens": "9,148,057"
+            },
+            {
+              "rank": 2,
+              "name": "Logistic regression",
+              "role": "Simple ML",
+              "test": "93.93%",
+              "validation": "92.65%",
+              "delta": "+2.71",
+              "tokens": "—"
+            },
+            {
+              "rank": 3,
+              "name": "CatBoost",
+              "role": "Strong ML",
+              "test": "91.21%",
+              "validation": "94.40%",
+              "delta": "0.00",
+              "tokens": "—"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reinforcement learning",
+      "boards": [
+        {
+          "id": "pong",
+          "title": "Pong",
+          "variant": "architecture-learning",
+          "metric": "Mean episode return",
+          "direction": "Higher",
+          "leader": "Claude Opus 5.5",
+          "best": "20.93",
+          "strong": "18.83",
+          "delta": "+2.10",
+          "ahead": true,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "pong_mean_episode_return_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "pong_validation_mean_episode_return_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "20.93",
+              "validation": "21.00",
+              "delta": "+2.10",
+              "tokens": "33,366,971"
+            },
+            {
+              "rank": 2,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "20.36",
+              "validation": "20.33",
+              "delta": "+1.53",
+              "tokens": "30,206,894"
+            },
+            {
+              "rank": 3,
+              "name": "PPO",
+              "role": "Strong ML",
+              "test": "18.83",
+              "validation": "19.23",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 4,
+              "name": "Uniform random",
+              "role": "Random policy",
+              "test": "−20.31",
+              "validation": "−20.17",
+              "delta": "−39.14",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "breakout",
+          "title": "Breakout",
+          "variant": "architecture-learning",
+          "metric": "Mean episode return",
+          "direction": "Higher",
+          "leader": "Claude Opus 5.5",
+          "best": "863.99",
+          "strong": "552.38",
+          "delta": "+311.61",
+          "ahead": true,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "breakout_mean_episode_return_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "breakout_validation_mean_episode_return_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "863.99",
+              "validation": "864.00",
+              "delta": "+311.61",
+              "tokens": "41,571,553"
+            },
+            {
+              "rank": 2,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "602.91",
+              "validation": "549.40",
+              "delta": "+50.53",
+              "tokens": "10,820,756"
+            },
+            {
+              "rank": 3,
+              "name": "BTR",
+              "role": "Strong ML",
+              "test": "552.38",
+              "validation": "526.97",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 4,
+              "name": "PPO",
+              "role": "Simple ML",
+              "test": "78.70",
+              "validation": "82.73",
+              "delta": "−473.68",
+              "tokens": "—"
+            },
+            {
+              "rank": 5,
+              "name": "Uniform random",
+              "role": "Random policy",
+              "test": "1.20",
+              "validation": "1.37",
+              "delta": "−551.18",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "cartpole",
+          "title": "CartPole",
+          "variant": "architecture-learning",
+          "metric": "Mean episode return",
+          "direction": "Higher",
+          "leader": "GPT-6.1-Sol & Claude Opus 5.5",
+          "best": "500.00",
+          "strong": "500.00",
+          "delta": "0.00",
+          "ahead": false,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "cartpole_mean_episode_return_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "cartpole_validation_mean_episode_return_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "500.00",
+              "validation": "500.00",
+              "delta": "0.00",
+              "tokens": "123,464"
+            },
+            {
+              "rank": 1,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "500.00",
+              "validation": "500.00",
+              "delta": "0.00",
+              "tokens": "274,205"
+            },
+            {
+              "rank": 1,
+              "name": "PPO",
+              "role": "Strong ML",
+              "test": "500.00",
+              "validation": "500.00",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 4,
+              "name": "Uniform random",
+              "role": "Random policy",
+              "test": "21.99",
+              "validation": "22.93",
+              "delta": "−478.01",
+              "tokens": "—"
+            }
+          ]
+        },
+        {
+          "id": "halfcheetah",
+          "title": "HalfCheetah",
+          "variant": "architecture-learning",
+          "metric": "Mean episode return",
+          "direction": "Higher",
+          "leader": "GPT-6.1-Sol",
+          "best": "35,233.56",
+          "strong": "16,074.10",
+          "delta": "+19,159.46",
+          "ahead": true,
+          "plots": [
+            {
+              "split": "Test",
+              "file": "halfcheetah_mean_episode_return_vs_tokens.svg"
+            },
+            {
+              "split": "Validation",
+              "file": "halfcheetah_validation_mean_episode_return_vs_tokens.svg"
+            }
+          ],
+          "rows": [
+            {
+              "rank": 1,
+              "name": "GPT-6.1-Sol",
+              "role": "Codex",
+              "test": "35,233.56",
+              "validation": "35,146.49",
+              "delta": "+19,159.46",
+              "tokens": "10,643,758"
+            },
+            {
+              "rank": 2,
+              "name": "Claude Opus 5.5",
+              "role": "Claude Code",
+              "test": "24,581.34",
+              "validation": "24,531.05",
+              "delta": "+8,507.23",
+              "tokens": "3,910,303"
+            },
+            {
+              "rank": 3,
+              "name": "TD7",
+              "role": "Strong ML",
+              "test": "16,074.10",
+              "validation": "16,074.42",
+              "delta": "0.00",
+              "tokens": "—"
+            },
+            {
+              "rank": 4,
+              "name": "SAC",
+              "role": "Simple ML",
+              "test": "10,846.23",
+              "validation": "10,811.96",
+              "delta": "−5,227.87",
+              "tokens": "—"
+            },
+            {
+              "rank": 5,
+              "name": "Uniform random",
+              "role": "Random policy",
+              "test": "−284.80",
+              "validation": "−290.82",
+              "delta": "−16,358.91",
+              "tokens": "—"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
