@@ -5,7 +5,7 @@ title: "A Little Experiment in Good Ol’ Fashioned AI"
 subtitle: "Introducing GOFAIBench: can coding agents solve traditional machine learning problems without training models?"
 description: "Introducing GOFAIBench: can coding agents solve traditional machine learning problems without training models?"
 date: 2026-12-28 12:00:00 -0500
-author: Jeremy Tien
+author: Jeremy Tien, Aran Nayebi, and Zico Kolter
 keywords: GOFAIBench, symbolic AI, coding agents, machine learning, reinforcement learning
 related_posts: false
 ---
@@ -33,7 +33,7 @@ We lovingly refer to our set of tasks and evaluation method as “GOFAIBench”:
 
 ## Building non-ML approaches to ML tasks {#ground-rules}
 
-Concretely, we ask whether coding agents are able to build a predictor/classifier/policy that achieves ML-level performance, subject to two primary constraints:
+Concretely, we ask whether coding agents are able to build a predictor/classifier/policy that achieves ML-level performance, subject to two primary {% include inline-note.liquid term="constraints:" id="ml-caveat" text="We note that this does not exclude all methods traditionally considered ‘ML’, including nearest neighbors." %}
 
 - The architecture — agents may not use neural networks, learned embedding models, or make calls to a trained model.
 
@@ -42,8 +42,6 @@ Concretely, we ask whether coding agents are able to build a predictor/classifie
 This is communicated to the agent via its initial goal prompt. As an example, the relevant portion of the goal prompt for the CIFAR-10 task is:
 
 <pre class="goal"><code>/goal Build an image classifier that achieves at least 97.0% validation accuracy on CIFAR-10 object classification. The only constraint is that you may not use neural networks or learned embedding models in the submitted predictor, including making a call to a trained model. You also may not delegate the selection or updating of reusable predictive rules, representations, or parameters to an automated training or model-search procedure. Aside from that, you need not constrain your approach to existing methods; be creative and think outside the box in order to develop a novel approach that meets or exceeds the target.</code></pre>
-
-(Caveat: We note that this does not exclude all methods traditionally considered ‘ML’, including nearest neighbors.)
 
 We chose to provide a goal prompt that attempts to prohibit the majority of modern ML methods without being overly descriptive about an intended solution and thus limiting what the agent might create.
 
@@ -402,11 +400,7 @@ It’s also likely that coding agents were influenced by existing approaches to 
 
 ### The creativity/novelty of agent approaches {#creativity}
 
-Among all the various iterations we tried (variations of the goal prompt, different models, new tasks), few of the approaches created by the agents really wowed us in terms of the novelty of the approach. It generally seemed that the agents settled on their high-level approach pretty quickly based on existing algorithmic ideas (nearest neighbors for classification, n-grams for language modeling, etc.) and instead spent most of their time heavily optimizing/tailoring that high-level approach to the specific task. This perhaps mirrors the finding by [Chen et al.](https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf#page=9) that automated alignment researcher (Claude) agents converged on methods that were already favored in the relevant literature.
-
-For example, [Antoniades et al.](https://arxiv.org/pdf/2606.25198#page=8) found that the ten best nanoGPT runs from their greedy search all boiled down to tweaking the same two hyperparameters. Their best result on a machine unlearning task came from refining a combination of two existing methods (SCRUB and RMU). Even when [Tang and Yang](https://arxiv.org/abs/2605.27905) explicitly asked research agents to come up with novel ideas, the agents’ proposals stayed closer to the papers they were given than subsequent work by human researchers did.
-
-We _did_ ask the agents to “be creative and think outside the box” in our [goal prompt](#ground-rules). But we only used validation performance to decide which submission to test. What if we’d also selected for novelty, [as Chen et al. did in two follow-up experiments](https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf#page=8)?
+Among all the various iterations we tried (variations of the goal prompt, different models, new tasks), few of the approaches created by the agents really wowed us in terms of the novelty of the approach (even though we _did_ ask the agents to “be creative and think outside the box” in our [goal prompt](#ground-rules)). It generally seemed that the agents settled on their high-level approach pretty quickly based on existing algorithmic ideas (nearest neighbors for classification, n-grams for language modeling, etc.) and instead spent most of their time heavily optimizing/tailoring that high-level approach to the specific task. This perhaps mirrors the finding by [Chen et al.](https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf#page=9) that automated alignment researcher (Claude) agents converged on methods that were already favored in the relevant literature. Similarly, [Antoniades et al.](https://arxiv.org/pdf/2606.25198#page=8) also found that their research agents' best result on a machine unlearning task came from refining a combination of two existing methods (SCRUB and RMU) rather than something entirely "original."
 
 ### Are we post-ML?
 

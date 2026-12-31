@@ -21,7 +21,9 @@ layout: default
     {% endif %}
     <p class="post-meta">
       Created on {{ page.date | date: '%B %d, %Y' }}
-      {% if page.author %}by {{ page.author }}{% endif %}
+      {% if page.author -%}
+        <span class="post-byline">by {{ page.author }}</span>
+      {%- endif %}
       {% if page.last_updated %}, last updated on {{ page.last_updated | date: '%B %d, %Y' }}{% endif %}
       {% if page.meta %}• {{ page.meta }}{% endif %}
     </p>
@@ -75,6 +77,30 @@ layout: default
     <div id="markdown-content">
       {{ content }}
     </div>
+    {% if content contains 'class="inline-note"' %}
+      <script>
+        for (const ref of document.querySelectorAll('.inline-note button')) {
+          const note = ref.popoverTargetElement;
+          if (!note) continue;
+
+          let preview = false;
+          ref.addEventListener('pointerenter', (event) => {
+            if (event.pointerType !== 'mouse' || note.matches(':popover-open')) return;
+            note.showPopover();
+            preview = true;
+          });
+          ref.parentElement.addEventListener('pointerleave', () => {
+            if (preview) note.hidePopover();
+            preview = false;
+          });
+          ref.addEventListener('click', (event) => {
+            // Keep a hover preview open on the first click. The browser handles subsequent clicks and Escape.
+            if (preview && note.matches(':popover-open')) event.preventDefault();
+            preview = false;
+          });
+        }
+      </script>
+    {% endif %}
   </article>
 
   {% if page.citation %}

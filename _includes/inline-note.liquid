@@ -1,0 +1,5 @@
+<span class="inline-note">
+  {{- include.term | escape -}}
+  <button type="button" popovertarget="{{ include.id }}" aria-label="Footnote" aria-describedby="{{ include.id }}">*</button>
+  <span popover id="{{ include.id }}" role="doc-footnote">{{ include.text | escape }}</span>
+</span>
