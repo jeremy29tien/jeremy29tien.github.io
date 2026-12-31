@@ -77,6 +77,31 @@ layout: default
     <div id="markdown-content">
       {{ content }}
     </div>
+    {% if content contains 'class="lb-chart"' %}
+      <dialog class="lb-viewer" closedby="any" aria-labelledby="lb-viewer-title">
+        <form method="dialog">
+          <span>
+            <strong id="lb-viewer-title">Scores vs. tokens</strong>
+            <small>Scroll sideways for the full plot</small>
+          </span>
+          <button type="submit" autofocus>Close</button>
+        </form>
+        <div tabindex="0" role="region" aria-label="Enlarged plot"></div>
+      </dialog>
+      <script>
+        const plotViewer = document.querySelector('.lb-viewer');
+        const plotArea = plotViewer.querySelector('[role=region]');
+        for (const button of document.querySelectorAll('.lb-chart')) {
+          button.addEventListener('click', () => {
+            const image = button.querySelector('img').cloneNode();
+            image.loading = 'eager';
+            plotArea.replaceChildren(image);
+            plotViewer.showModal();
+            plotArea.scrollTo(0, 0);
+          });
+        }
+      </script>
+    {% endif %}
     {% if content contains 'class="inline-note"' %}
       <script>
         for (const ref of document.querySelectorAll('.inline-note button')) {

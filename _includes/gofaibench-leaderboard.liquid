@@ -2,8 +2,8 @@
 {% assign figures = '/assets/blog/gofaibench/leaderboard/' | relative_url %}
 <div class="gofai-board">
   <p class="lb-intro">
-    The overview compares each task’s best agent on test with its strong ML baseline. Open a task for the full rankings, validation scores, token
-    counts and plots.
+    The overview compares each task’s best agent on test with its strong ML baseline. Open a task for the full rankings and a plot of scores versus
+    tokens. Switch between test and validation scores or select the plot to enlarge it.
   </p>
   {% for section in report.sections %}
     <div class="lb-group">
@@ -81,19 +81,37 @@
               {% when 'har' %}
                 <p class="lb-note">CatBoost won on validation. The other candidate, an RBF SVM, tied GPT-6.1-Sol at 94.77% on test.</p>
             {% endcase %}
-            {% for plot in board.plots %}
-              <details class="lb-plot">
-                <summary>{{ plot.split }} scores vs. tokens</summary>
-                <img
-                  src="{{ figures }}{{ plot.file }}"
-                  alt="{{ board.title }}{% if board.variant == 'learning' %}, relaxed prompt{% endif %}. {{ plot.split }} {{ board.metric | downcase }} by token budget, with measured baselines."
-                  loading="lazy"
-                  data-zoomable
-                  width="1060"
-                  height="630"
+            {% assign plot_group = 'plot-' | append: board.id | append: '-' | append: board.variant %}
+            <div class="lb-plot" role="group" aria-label="{{ board.title }} scores vs. tokens, {{ board.variant }} prompt">
+              {% for plot in board.plots %}
+                {% assign plot_id = plot_group | append: '-' | append: plot.split | downcase %}
+                <input
+                  type="radio"
+                  class="sr-only"
+                  name="{{ plot_group }}"
+                  id="{{ plot_id }}"
+                  {% if forloop.first %}
+                    checked
+                  {% endif %}
                 >
-              </details>
-            {% endfor %}
+                <label for="{{ plot_id }}">{{ plot.split }}</label>
+                <button type="button" class="lb-chart" aria-haspopup="dialog">
+                  <span class="lb-enlarge">
+                    Enlarge
+                    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <path d="M2 7V2h5m2 0h5v5m0 2v5H9m-2 0H2V9" />
+                    </svg>
+                  </span>
+                  <img
+                    src="{{ figures }}{{ plot.file }}"
+                    alt="{{ board.title }}{% if board.variant == 'learning' %}, relaxed prompt{% endif %}. {{ plot.split }} {{ board.metric | downcase }} by token budget, with measured baselines."
+                    loading="lazy"
+                    width="1060"
+                    height="630"
+                  >
+                </button>
+              {% endfor %}
+            </div>
           </div>
         </details>
       {% endfor %}
